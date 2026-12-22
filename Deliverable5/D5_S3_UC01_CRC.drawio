@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="mnCZ-NBgwEfo-EA2VSg6">
+    <mxGraphModel dx="732" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-29" parent="1" style="shape=table;startSize=20;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="villageController &lt;&lt;controller&gt;&gt;" vertex="1">
+          <mxGeometry height="110" width="500" x="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-30" parent="ZQ7OrqeRY4UdGHqNQ4il-29" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="90" width="500" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-31" parent="ZQ7OrqeRY4UdGHqNQ4il-30" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;search coordinators by name&lt;/li&gt;&lt;li&gt;check that required fields are present(FR-001)&lt;/li&gt;&lt;li&gt;create the village and link the selected coordinators&lt;/li&gt;&lt;li&gt;ask the data access layer to save the village&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="90" width="340" as="geometry">
+            <mxRectangle height="90" width="340" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-32" parent="ZQ7OrqeRY4UdGHqNQ4il-30" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="village&lt;div&gt;CommunityCoordinator&lt;/div&gt;&lt;div&gt;VillageDA&lt;/div&gt;&lt;div&gt;CoordinatorDA&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="160" x="340" as="geometry">
+            <mxRectangle height="90" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-36" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="Village" vertex="1">
+          <mxGeometry height="110" width="500" x="200" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-37" parent="ZQ7OrqeRY4UdGHqNQ4il-36" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="80" width="500" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-38" parent="ZQ7OrqeRY4UdGHqNQ4il-37" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;Know its name, governorate and location&lt;/li&gt;&lt;li&gt;Know the coordinators who work in it&lt;/li&gt;&lt;li&gt;add a coordinator&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="80" width="340" as="geometry">
+            <mxRectangle height="80" width="340" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-39" parent="ZQ7OrqeRY4UdGHqNQ4il-37" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="CommunityCoordinator" vertex="1">
+          <mxGeometry height="80" width="160" x="340" as="geometry">
+            <mxRectangle height="80" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-40" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="CommunityCoordinator" vertex="1">
+          <mxGeometry height="70" width="500" x="200" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-41" parent="ZQ7OrqeRY4UdGHqNQ4il-40" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="500" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-42" parent="ZQ7OrqeRY4UdGHqNQ4il-41" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;know its ID and name&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="40" width="340" as="geometry">
+            <mxRectangle height="40" width="340" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-43" parent="ZQ7OrqeRY4UdGHqNQ4il-41" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="40" width="160" x="340" as="geometry">
+            <mxRectangle height="40" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-44" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="VillageRegistrationForm (view)" vertex="1">
+          <mxGeometry height="110" width="500" x="200" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-45" parent="ZQ7OrqeRY4UdGHqNQ4il-44" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="80" width="500" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-46" parent="ZQ7OrqeRY4UdGHqNQ4il-45" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;accept the coordinator search name and show matches&lt;/li&gt;&lt;li&gt;accept village details and selected coordinators&lt;/li&gt;&lt;li&gt;show the confirmation or the missing-field message&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="80" width="340" as="geometry">
+            <mxRectangle height="80" width="340" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-47" parent="ZQ7OrqeRY4UdGHqNQ4il-45" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=center;" value="VillageController" vertex="1">
+          <mxGeometry height="80" width="160" x="340" as="geometry">
+            <mxRectangle height="80" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-48" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="VillageDA (data access)" vertex="1">
+          <mxGeometry height="80" width="500" x="200" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-49" parent="ZQ7OrqeRY4UdGHqNQ4il-48" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="50" width="500" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-50" parent="ZQ7OrqeRY4UdGHqNQ4il-49" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;insert a village and its coordinator links&lt;/li&gt;&lt;li&gt;return the generated villageID&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="50" width="340" as="geometry">
+            <mxRectangle height="50" width="340" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-51" parent="ZQ7OrqeRY4UdGHqNQ4il-49" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Village" vertex="1">
+          <mxGeometry height="50" width="160" x="340" as="geometry">
+            <mxRectangle height="50" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-52" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="CoordinatorDA (data access)" vertex="1">
+          <mxGeometry height="80" width="500" x="200" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-53" parent="ZQ7OrqeRY4UdGHqNQ4il-52" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="50" width="500" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-54" parent="ZQ7OrqeRY4UdGHqNQ4il-53" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;find coordinators by name&lt;/li&gt;&lt;li&gt;find a coordinator by ID&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="50" width="340" as="geometry">
+            <mxRectangle height="50" width="340" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZQ7OrqeRY4UdGHqNQ4il-55" parent="ZQ7OrqeRY4UdGHqNQ4il-53" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="CommunityCoordinator" vertex="1">
+          <mxGeometry height="50" width="160" x="340" as="geometry">
+            <mxRectangle height="50" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
