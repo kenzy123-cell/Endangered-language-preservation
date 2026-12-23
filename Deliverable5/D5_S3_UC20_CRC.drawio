@@ -1,0 +1,74 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="TCfGrLwVtmS-E6RSUNSY">
+    <mxGraphModel dx="732" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-1" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="AccessLevelController &lt;&lt;controller&gt;&gt;" vertex="1">
+          <mxGeometry height="110" width="440" x="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-2" parent="bpmBXQmyHrzP2M3ZEl-2-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="80" width="440" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-3" parent="bpmBXQmyHrzP2M3ZEl-2-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;find the recording&lt;/li&gt;&lt;li&gt;set the&amp;nbsp; new access level&lt;/li&gt;&lt;li&gt;ask the data access layer to save it&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="80" width="276" as="geometry">
+            <mxRectangle height="80" width="276" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-4" parent="bpmBXQmyHrzP2M3ZEl-2-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Recording&lt;div&gt;RecordingDA&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="164" x="276" as="geometry">
+            <mxRectangle height="80" width="164" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-5" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="Recording" vertex="1">
+          <mxGeometry height="70" width="440" x="200" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-6" parent="bpmBXQmyHrzP2M3ZEl-2-5" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="440" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-7" parent="bpmBXQmyHrzP2M3ZEl-2-6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;know and&amp;nbsp; change its access level&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry">
+            <mxRectangle height="40" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-8" parent="bpmBXQmyHrzP2M3ZEl-2-6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="AccessLevel" vertex="1">
+          <mxGeometry height="40" width="160" x="280" as="geometry">
+            <mxRectangle height="40" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-9" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="AccessLevelForm (view)" vertex="1">
+          <mxGeometry height="90" width="440" x="200" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-10" parent="bpmBXQmyHrzP2M3ZEl-2-9" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="60" width="440" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-11" parent="bpmBXQmyHrzP2M3ZEl-2-10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;show the recording and its current level&lt;/li&gt;&lt;li&gt;accept the new level&lt;/li&gt;&lt;li&gt;show the confirmation&amp;nbsp;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="60" width="280" as="geometry">
+            <mxRectangle height="60" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-12" parent="bpmBXQmyHrzP2M3ZEl-2-10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="AccessLevelController" vertex="1">
+          <mxGeometry height="60" width="160" x="280" as="geometry">
+            <mxRectangle height="60" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-13" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="RecordingDA (data access)" vertex="1">
+          <mxGeometry height="80" width="440" x="200" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-14" parent="bpmBXQmyHrzP2M3ZEl-2-13" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="50" width="440" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-15" parent="bpmBXQmyHrzP2M3ZEl-2-14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;read a recording by ID&lt;/li&gt;&lt;li&gt;update its access level&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="50" width="280" as="geometry">
+            <mxRectangle height="50" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmBXQmyHrzP2M3ZEl-2-16" parent="bpmBXQmyHrzP2M3ZEl-2-14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Recording" vertex="1">
+          <mxGeometry height="50" width="160" x="280" as="geometry">
+            <mxRectangle height="50" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

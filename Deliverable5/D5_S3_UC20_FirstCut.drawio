@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Hulyy8H-D-Mst7BikQ3-">
+    <mxGraphModel dx="500" dy="614" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="5BNxxSPN3LGfPBWXR9bg-1" parent="1" style="html=1;whiteSpace=wrap;" value="«controller»&lt;br&gt;&lt;b&gt;AccessLevelController&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="400" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="5BNxxSPN3LGfPBWXR9bg-2" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Recording&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-recordingID: int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-accessLevel: AccessLevel&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="400" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="5BNxxSPN3LGfPBWXR9bg-3" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;AccessLevel&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;PUBLIC&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;APPROVED_RESEARCHERS&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;COMMUNITY_MEMBERS_ONLY&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;FAMILY_ONLY&lt;/p&gt;" vertex="1">
+          <mxGeometry height="140" width="190" x="390" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="5BNxxSPN3LGfPBWXR9bg-4" edge="1" parent="1" source="5BNxxSPN3LGfPBWXR9bg-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="5BNxxSPN3LGfPBWXR9bg-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="170" as="sourcePoint" />
+            <mxPoint x="520" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5BNxxSPN3LGfPBWXR9bg-5" edge="1" parent="1" source="5BNxxSPN3LGfPBWXR9bg-3" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.461;exitY=-0.007;exitDx=0;exitDy=0;exitPerimeter=0;endFill=0;startArrow=classic;startFill=1;" target="5BNxxSPN3LGfPBWXR9bg-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="470" y="340" as="sourcePoint" />
+            <mxPoint x="520" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
