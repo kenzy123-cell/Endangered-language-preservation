@@ -1,0 +1,90 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="FlApw5OhO2wt4xwvcgxZ">
+    <mxGraphModel dx="732" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--1" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="SpellingController &lt;&lt;controller&gt;&gt;" vertex="1">
+          <mxGeometry height="100" width="400" x="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--2" parent="gkWm8kcwkNZ9moMyEYM--1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="70" width="400" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--3" parent="gkWm8kcwkNZ9moMyEYM--2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;supply the language variety list&lt;/li&gt;&lt;li&gt;create the spelling convention&lt;/li&gt;&lt;li&gt;ask the data access layer to save it&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="70" width="240" as="geometry">
+            <mxRectangle height="70" width="240" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--4" parent="gkWm8kcwkNZ9moMyEYM--2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="SpellingConvention&lt;div&gt;LanguageVarietyDA&lt;/div&gt;&lt;div&gt;LinguistDA&lt;/div&gt;&lt;div&gt;SpellingConventionDA&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" x="240" as="geometry">
+            <mxRectangle height="70" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--5" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="SpellingConvention" vertex="1">
+          <mxGeometry height="98" width="400" x="200" y="152" as="geometry" />
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--6" parent="gkWm8kcwkNZ9moMyEYM--5" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="68" width="400" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--7" parent="gkWm8kcwkNZ9moMyEYM--6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;know its word and agreed spelling&lt;/li&gt;&lt;li&gt;know its language variety and the senior linguist who recorded it&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="68" width="240" as="geometry">
+            <mxRectangle height="68" width="240" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--8" parent="gkWm8kcwkNZ9moMyEYM--6" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="LanguageVariety&lt;div&gt;SeniorLinguist&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="160" x="240" as="geometry">
+            <mxRectangle height="68" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--9" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="SpellingConventionForm (view)" vertex="1">
+          <mxGeometry height="100" width="400" x="200" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--10" parent="gkWm8kcwkNZ9moMyEYM--9" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="70" width="400" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--11" parent="gkWm8kcwkNZ9moMyEYM--10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;accept word, agreed spelling and variety&lt;/li&gt;&lt;li&gt;show the confirmation&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="70" width="240" as="geometry">
+            <mxRectangle height="70" width="240" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--12" parent="gkWm8kcwkNZ9moMyEYM--10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="SpellingController" vertex="1">
+          <mxGeometry height="70" width="160" x="240" as="geometry">
+            <mxRectangle height="70" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--13" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="SpellingConventionDA (data access)" vertex="1">
+          <mxGeometry height="90" width="400" x="200" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--14" parent="gkWm8kcwkNZ9moMyEYM--13" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="60" width="400" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--15" parent="gkWm8kcwkNZ9moMyEYM--14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;insert a convention&lt;/li&gt;&lt;li&gt;find conventions by word (reused by UC10)&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="60" width="240" as="geometry">
+            <mxRectangle height="60" width="240" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--16" parent="gkWm8kcwkNZ9moMyEYM--14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="SpellingConvention" vertex="1">
+          <mxGeometry height="60" width="160" x="240" as="geometry">
+            <mxRectangle height="60" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--17" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="LanguageVarietyDA, LinguistDA (data access)" vertex="1">
+          <mxGeometry height="85" width="400" x="200" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--18" parent="gkWm8kcwkNZ9moMyEYM--17" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="55" width="400" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--19" parent="gkWm8kcwkNZ9moMyEYM--18" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;" value="&lt;ul&gt;&lt;li&gt;read the varieties&lt;/li&gt;&lt;li&gt;find a senior linguist by ID&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="55" width="240" as="geometry">
+            <mxRectangle height="55" width="240" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gkWm8kcwkNZ9moMyEYM--20" parent="gkWm8kcwkNZ9moMyEYM--18" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="LanguageVariety&lt;div&gt;SeniorLinguist&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="160" x="240" as="geometry">
+            <mxRectangle height="55" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
